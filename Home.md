@@ -2,8 +2,11 @@
 
 ## Table of Contents
 
-1.[Why am I writing this wiki?](##Why-am-I-writing-this-wiki-?)
-2.[What else will I practice?](##What-else-will-practice-?)
+1. [Why am I writing this wiki?](##Why-am-I-writing-this-wiki-?)
+2. [What else will I practice?](##What-else-will-practice-?)
+
+
+
 
 
 ## Why am I writing this wiki?
